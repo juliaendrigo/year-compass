@@ -48,7 +48,7 @@ To select text with the mouse, hold `⇧` and drag.
 It needs Python 3.9 or later and nothing else. On a Mac, the one that comes with Apple’s developer tools is enough
 (`xcode-select --install`).
 
-It hasn’t been tested on Linux.
+It hasn’t been tested on Linux yet but should work.
 
 ```sh
 git clone https://github.com/juliaendrigo/year_compass.git
