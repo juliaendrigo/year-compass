@@ -1,0 +1,4 @@
+# left out of downloads (the ZIP), but kept in the repo
+/tests export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore
